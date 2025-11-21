@@ -1,5 +1,5 @@
 import React from 'react'
-import Hero from './hero'
+import Hero from './Hero'
 import About from './About'
 import Skills from './skills'
 import FeaturedProjects from './Projects'
