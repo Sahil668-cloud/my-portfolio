@@ -58,10 +58,10 @@ const Footer = () => {
 
                     {/* Social Links */}
                     <div className="flex gap-4 mt-4">
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                        <a href="http://github.com/sahil668-cloud/" target="_blank" rel="noopener noreferrer">
                             <FiGithub size={22} className="hover:text-[#FFB347] transition" />
                         </a>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.linkedin.com/in/sahil-590957365/" target="_blank" rel="noopener noreferrer">
                             <FiLinkedin size={22} className="hover:text-[#9d4edd] transition" />
                         </a>
                         <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
